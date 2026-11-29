@@ -8,10 +8,10 @@ land belonged to a lord, the *Grundherr*. For the holdings in this book that
 lord was the ruler of Schaumburg-Lippe, and the Rentkammer managed his property
 (see [What Was the Rentkammer?](../rentkammer/what-was-the-rentkammer.md)). The Kolon held a
 hereditary right to live on the holding and use it, and in return he owed dues
-and labour services. He could not divide the holding, and he could sell it or
-borrow against it only with the lord's consent. This is why so many of the case
-files are petitions: the Kolon had to ask before he could change anything
-attached to the Stätte.
+and labour services. The holding was impartible: the Kolon could not be subdivied; and he could
+sell it or borrow against it only with the lord's consent. This is why so many of the case
+files are petitions: the Kolon had to ask before he could change anything attached to the
+Stätte.
 
 ## The terms
 
