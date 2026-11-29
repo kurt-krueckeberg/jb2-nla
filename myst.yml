@@ -32,7 +32,6 @@ project:
 
     - title: General Documents
       children:
-        - file: general-docs/overview.md
         - file: 2728/survey-1737.md
           title: Householder Survey (1737)
         - file: 2741/index.md
