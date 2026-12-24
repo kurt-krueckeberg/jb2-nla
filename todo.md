@@ -1,5 +1,13 @@
 # TODO
 
+## Genealogical Date Issue Regarding Rentkammer case 146
+
+The Rentkammer documents that allow JHK top saell his holding and emigrate are dated in August.
+His initial Pettion states he must be in Bremen the first week of the currentmont, and that
+document is dated September. Was the Petitio post-dated to reflect a decision that had
+previsouly been made?
+
+
 **TODO NEXT:** https://claude.ai/share/daeb7bdb-3352-4bee-84de-89682234c02f
 
 ## See claude-case-file-analysis.md 
@@ -10,17 +18,6 @@ two documents:
 1. the intial Krückeberg petition, the Rentkammer response of requesting a Forestry
    dept. assessment, which was written onto the front of the petition.
 2. Whatever document 2 is likewise summarize it well and succinctly.
-
-## AI an Archivists
-
-Use Archivists to discover where records might be. Use AI to reason about
-the records I need.
-
-## Finish Funke tranalation
-
-It is in [repo](https://github.com/kurt-krueckeberg/funke.git),
-and this file: modern-english-translation.t,
-and this file: modern-english-translation.txtt
 
 ## The Case Study How-To Guide
 
