@@ -156,3 +156,5 @@ img.image-override,
 .doc-text table.compact td p {
     margin: 0;
 }
+/* flat-table cells: a list that starts a cell gets no top margin */
+table.flat-table :is(td, th) > :is(ul, ol):first-child { margin-top: 0; } 
